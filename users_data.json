@@ -1,0 +1,19 @@
+{
+  "users": {
+    "8505118420": {
+      "limit": 30000,
+      "used": 15,
+      "username": "salohiddinWebDev",
+      "first_seen": "2026-05-31T19:32:37.460467"
+    },
+    "8000": {
+      "limit": 101,
+      "used": 0,
+      "username": null,
+      "first_seen": "2026-05-31T19:34:22.283998"
+    }
+  },
+  "admins": [
+    8505118420
+  ]
+}
